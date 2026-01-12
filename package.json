@@ -1,0 +1,24 @@
+{
+  "name": "localpilot",
+  "version": "1.0.0",
+  "description": "在用户本机驾驶（Pilot）智能体执行本地工具，同时用 CLI 做驾驶舱 UI。",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node ./lib/bootstrap.js"
+  },
+  "bin": {
+    "localpilot": "./bin/localpilot.js"
+  },
+  "files": ["bin", "lib"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/donglisuccess/LocalPilot.git"
+  },
+  "keywords": ["agent", "cli", "local", "fastapi", "uv", "sse"],
+  "author": "dongli",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/donglisuccess/LocalPilot/issues"
+  },
+  "homepage": "https://github.com/donglisuccess/LocalPilot#readme"
+}
